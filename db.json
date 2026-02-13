@@ -1,0 +1,19 @@
+{
+  "perfil": {
+    "nome": "Carolaine",
+    "idade": 16
+  },
+
+  "endereco": {
+    "rua": "Rua das Flores",
+    "cidade": "Campo Largo",
+    "estado": "PR",
+    "cep": "83600-000"
+  },
+
+  "escolaridade": {
+    "escola": "Otalipio pereira de andrade",
+    "curso": "Ensino Médio TEC.DS",
+    "conclusao": "Em andamento"
+  }
+}
